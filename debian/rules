@@ -1,0 +1,6 @@
+#!/usr/bin/make -f
+%:
+	dh $@
+override_dh_install:
+	dh_install
+	install -m 644 debian/autoload.php debian/php-pimple/usr/share/php/Pimple/autoload.php

@@ -1,0 +1,18 @@
+Source: php-pimple
+Section: php
+Priority: optional
+Maintainer: Vítězslav Dvořák <info@vitexsoftware.cz>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+Homepage: https://github.com/silexphp/Pimple
+Vcs-Git: https://github.com/VitexSoftware/php-pimple.git
+Vcs-Browser: https://github.com/VitexSoftware/php-pimple
+Rules-Requires-Root: no
+
+Package: php-pimple
+Architecture: all
+Multi-Arch: foreign
+Depends: ${misc:Depends}, php-common, php-psr-container
+Description: Simple PHP Dependency Injection Container
+ Pimple is a simple PHP Dependency Injection Container. It is available
+ as a standalone component, and as part of the Slim framework.
